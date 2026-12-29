@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Peter Zwegert Gedächtnis Tool</title>
+    <language>de</language>
+    <item>
+      <title>Version 0.13.0</title>
+      <pubDate>Tue, 29 Dec 2026 10:15:46 +0000</pubDate>
+      <sparkle:version>0.13.0</sparkle:version>
+      <sparkle:shortVersionString>0.13.0</sparkle:shortVersionString>
+      <description>&lt;!DOCTYPE html&gt;&lt;html lang="de"&gt;&lt;head&gt;&lt;meta charset="utf-8"&gt;&lt;style&gt;html{color-scheme:light}body{background:#fff;color:#1f1f1f;font:13px 'Segoe UI',sans-serif;margin:10px}h3{font-size:14px;margin:10px 0 4px}ul{margin:0;padding-left:20px}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;h3&gt;Neu&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Die Windows-App kann sich selbst aktualisieren: Sie sucht einmal am Tag nach einer neuen Version und fragt, bevor sie etwas installiert. Nach dem Update startet sie von selbst wieder.&lt;/li&gt;&lt;li&gt;Unter „Mehr“ gibt es „Nach Updates suchen“ und einen Schalter für die tägliche Suche.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Verbessert&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Mitten im Einlesen installiert die App kein Update, sondern bittet, es danach noch einmal zu versuchen.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      <enclosure url="https://github.com/lukas-tr8/finanzanalyse-updates/releases/download/v0.13.0/Zwegert-Tool-0.13.0-setup.exe" length="42656574" type="application/octet-stream" sparkle:edSignature="G9stsUx0yuXFkJweSSkjc81ClElOmKo3DJDZCyocgFoP8HxJKzHCQsZnyrddV7vVlGQLp566a2Hj4eGb/SjSBQ==" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /NOCANCEL /SUPPRESSMSGBOXES /CLOSEAPPLICATIONS" />
+    </item>
+  </channel>
+</rss>
