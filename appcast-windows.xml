@@ -4,14 +4,13 @@
     <title>Peter Zwegert Gedächtnis Tool</title>
     <language>de</language>
     <item>
-      <title>Version 0.13.0</title>
-      <pubDate>Tue, 29 Dec 2026 10:15:46 +0000</pubDate>
-      <sparkle:version>0.13.0</sparkle:version>
-      <sparkle:shortVersionString>0.13.0</sparkle:shortVersionString>
+      <title>Version 0.13.1</title>
+      <pubDate>Tue, 29 Dec 2026 10:35:52 +0000</pubDate>
+      <sparkle:version>0.13.1</sparkle:version>
+      <sparkle:shortVersionString>0.13.1</sparkle:shortVersionString>
       <description>&lt;!DOCTYPE html&gt;&lt;html lang="de"&gt;&lt;head&gt;&lt;meta charset="utf-8"&gt;&lt;style&gt;html{color-scheme:light}body{background:#fff;color:#1f1f1f;font:13px 'Segoe UI',sans-serif;margin:10px}h3{font-size:14px;margin:10px 0 4px}ul{margin:0;padding-left:20px}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;h3&gt;Neu&lt;/h3&gt;
-&lt;ul&gt;&lt;li&gt;Die Windows-App kann sich selbst aktualisieren: Sie sucht einmal am Tag nach einer neuen Version und fragt, bevor sie etwas installiert. Nach dem Update startet sie von selbst wieder.&lt;/li&gt;&lt;li&gt;Unter „Mehr“ gibt es „Nach Updates suchen“ und einen Schalter für die tägliche Suche.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Verbessert&lt;/h3&gt;
-&lt;ul&gt;&lt;li&gt;Mitten im Einlesen installiert die App kein Update, sondern bittet, es danach noch einmal zu versuchen.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</description>
-      <enclosure url="https://github.com/lukas-tr8/finanzanalyse-updates/releases/download/v0.13.0/Zwegert-Tool-0.13.0-setup.exe" length="42656574" type="application/octet-stream" sparkle:edSignature="G9stsUx0yuXFkJweSSkjc81ClElOmKo3DJDZCyocgFoP8HxJKzHCQsZnyrddV7vVlGQLp566a2Hj4eGb/SjSBQ==" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /NOCANCEL /SUPPRESSMSGBOXES /CLOSEAPPLICATIONS" />
+&lt;ul&gt;&lt;li&gt;Menüleiste oben im Fenster mit Datei, Bearbeiten, Ansicht und Hilfe, dazu Tastenkürzel wie Strg+E für das Einlesen und Strg+1 bis Strg+7 für die Seiten.&lt;/li&gt;&lt;li&gt;Die Seiten lassen sich mit Strg+Plus und Strg+Minus vergrößern und verkleinern.&lt;/li&gt;&lt;li&gt;„Mehr“ listet alle Tastenkürzel, und „Nach Updates suchen“ steht zusätzlich im Menü „Hilfe“.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      <enclosure url="https://github.com/lukas-tr8/finanzanalyse-updates/releases/download/v0.13.1/Zwegert-Tool-0.13.1-setup.exe" length="42674052" type="application/octet-stream" sparkle:edSignature="6cEAxA5pFhW8m9sg7bjAi2xj4zDwkBqYYrpB7tX6XgmxtBtvXl+gg5ItnIX4iGWYNCaFHqC+Oas78DO0xAJPAw==" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /NOCANCEL /SUPPRESSMSGBOXES /CLOSEAPPLICATIONS" />
     </item>
   </channel>
 </rss>
