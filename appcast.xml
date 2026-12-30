@@ -4,14 +4,16 @@
     <title>Peter Zwegert Gedächtnis Tool</title>
     <language>de</language>
     <item>
-      <title>Version 0.14.1</title>
-      <pubDate>Wed, 30 Dec 2026 11:27:35 +0000</pubDate>
-      <sparkle:version>0.14.1</sparkle:version>
-      <sparkle:shortVersionString>0.14.1</sparkle:shortVersionString>
+      <title>Version 0.14.2</title>
+      <pubDate>Wed, 30 Dec 2026 11:44:24 +0000</pubDate>
+      <sparkle:version>0.14.2</sparkle:version>
+      <sparkle:shortVersionString>0.14.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;Verbessert&lt;/h3&gt;
-&lt;ul&gt;&lt;li&gt;Die Mac-App ist jetzt signiert und von Apple beglaubigt. macOS öffnet sie ohne Warnung, der Umweg über „Dennoch öffnen“ entfällt.&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/lukas-tr8/finanzanalyse-updates/releases/download/v0.14.1/Zwegert-Tool-0.14.1.dmg" length="52674981" type="application/octet-stream" sparkle:edSignature="ZRkwoXn3o+dFlhChaQIiMvShg6zLballjI8S/vsRhkRpozg/WhJ/mPa2N9K8nevOsWY8B2b+VmJavh3CuvN4AA==" />
+      <description>&lt;h3&gt;Neu&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Das Depot hat jetzt sechs Bereiche, zwischen denen du oben auf der Seite wechselst: Überblick, Aufteilung, Entwicklung, Erträge, Kosten und Steuern, Umsätze.&lt;/li&gt;&lt;li&gt;Neuer Bereich „Erträge“: Ausschüttungen, Dividenden und Zinsen je Jahr, je Monat und je Wertpapier, vor und nach Steuern, dazu die Ausschüttungsrendite auf den Einstandswert und auf den Kurswert.&lt;/li&gt;&lt;li&gt;Neuer Bereich „Kosten und Steuern“: Ordergebühren und ihr Anteil am Handelsvolumen, einbehaltene Steuern nach Anlass und Steuerart, realisierte Gewinne und Verluste je Jahr.&lt;/li&gt;&lt;li&gt;Unter „Kaufposten“ steht je Wertpapier jeder einzelne Kauf, der noch im Depot liegt, mit Buchgewinn und Haltedauer. So siehst du, welche Stücke ein Verkauf zuerst nimmt und was in ihnen steckt.&lt;/li&gt;&lt;li&gt;Neuer Bereich „Umsätze“: alle Käufe, Verkäufe, Erträge und Zahlungen als Liste, mit Filtern nach Art, Wertpapier und Jahr. Ein Klick auf ein Wertpapier im Bestand oder auf eine Zahl in den Jahrestabellen führt dorthin.&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;Verbessert&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Eine eigene Steuer- oder Gebührenbuchung des Brokers ohne Steuerspalte zählt jetzt bei den Steuern und Gebühren des Jahres mit.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/lukas-tr8/finanzanalyse-updates/releases/download/v0.14.2/Zwegert-Tool-0.14.2.dmg" length="52048722" type="application/octet-stream" sparkle:edSignature="ObTFMUpj1dDwUdxNF2Pqdmhm3fvIP/FnIPdyY5MkJ5jLtA6Iq0/O3qnvE3kJvhmftpPi6PGgl2jVHDSF/48fBw==" />
     </item>
   </channel>
 </rss>
