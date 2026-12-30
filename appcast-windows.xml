@@ -4,14 +4,14 @@
     <title>Peter Zwegert Gedächtnis Tool</title>
     <language>de</language>
     <item>
-      <title>Version 0.14.2</title>
-      <pubDate>Wed, 30 Dec 2026 11:44:24 +0000</pubDate>
-      <sparkle:version>0.14.2</sparkle:version>
-      <sparkle:shortVersionString>0.14.2</sparkle:shortVersionString>
+      <title>Version 0.14.3</title>
+      <pubDate>Wed, 30 Dec 2026 13:04:51 +0000</pubDate>
+      <sparkle:version>0.14.3</sparkle:version>
+      <sparkle:shortVersionString>0.14.3</sparkle:shortVersionString>
       <description>&lt;!DOCTYPE html&gt;&lt;html lang="de"&gt;&lt;head&gt;&lt;meta charset="utf-8"&gt;&lt;style&gt;html{color-scheme:light}body{background:#fff;color:#1f1f1f;font:13px 'Segoe UI',sans-serif;margin:10px}h3{font-size:14px;margin:10px 0 4px}ul{margin:0;padding-left:20px}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;h3&gt;Neu&lt;/h3&gt;
-&lt;ul&gt;&lt;li&gt;Das Depot hat jetzt sechs Bereiche, zwischen denen du oben auf der Seite wechselst: Überblick, Aufteilung, Entwicklung, Erträge, Kosten und Steuern, Umsätze.&lt;/li&gt;&lt;li&gt;Neuer Bereich „Erträge“: Ausschüttungen, Dividenden und Zinsen je Jahr, je Monat und je Wertpapier, vor und nach Steuern, dazu die Ausschüttungsrendite auf den Einstandswert und auf den Kurswert.&lt;/li&gt;&lt;li&gt;Neuer Bereich „Kosten und Steuern“: Ordergebühren und ihr Anteil am Handelsvolumen, einbehaltene Steuern nach Anlass und Steuerart, realisierte Gewinne und Verluste je Jahr.&lt;/li&gt;&lt;li&gt;Unter „Kaufposten“ steht je Wertpapier jeder einzelne Kauf, der noch im Depot liegt, mit Buchgewinn und Haltedauer. So siehst du, welche Stücke ein Verkauf zuerst nimmt und was in ihnen steckt.&lt;/li&gt;&lt;li&gt;Neuer Bereich „Umsätze“: alle Käufe, Verkäufe, Erträge und Zahlungen als Liste, mit Filtern nach Art, Wertpapier und Jahr. Ein Klick auf ein Wertpapier im Bestand oder auf eine Zahl in den Jahrestabellen führt dorthin.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Verbessert&lt;/h3&gt;
-&lt;ul&gt;&lt;li&gt;Eine eigene Steuer- oder Gebührenbuchung des Brokers ohne Steuerspalte zählt jetzt bei den Steuern und Gebühren des Jahres mit.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</description>
-      <enclosure url="https://github.com/lukas-tr8/finanzanalyse-updates/releases/download/v0.14.2/Zwegert-Tool-0.14.2-setup.exe" length="42843191" type="application/octet-stream" sparkle:edSignature="L4G/DBzoDVWlYA6QF4L60fH5XHF6wLpVDNEpc/U+yknQRJChWuPBB5P++/vLJZt2OFBUhrV873BiJOQrVdNQCA==" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /NOCANCEL /SUPPRESSMSGBOXES /CLOSEAPPLICATIONS" />
+&lt;ul&gt;&lt;li&gt;Neuer Knopf „Aktuelle Kurse abrufen“ auf der Seite Depot: Er lädt die öffentliche Kursliste der ganzen Börse gettex und bewertet dein Depot mit den Kursen von heute, ohne Terminal und ohne Datei.&lt;/li&gt;&lt;li&gt;Der Abruf verrät nicht, welche Wertpapiere du hältst: Geladen wird immer der ganze Markt, behalten werden nur die Kurse deiner Wertpapiere, der Rest wird sofort verworfen. Gespeichert wird eine einzige kleine Datei, die je Abruf um ein paar Zeilen wächst.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Verbessert&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Das Programm geht für Kurse nur auf diesen Knopf hin ins Internet, nie von selbst und nie mit einer Abfrage zu einem einzelnen Wertpapier. Die Beschreibung auf der Seite Depot nennt jetzt alle drei Wege zu aktuellen Kursen.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      <enclosure url="https://github.com/lukas-tr8/finanzanalyse-updates/releases/download/v0.14.3/Zwegert-Tool-0.14.3-setup.exe" length="42878742" type="application/octet-stream" sparkle:edSignature="UWKCTJ2/YjWLfyenblwPBnEnWUbCE/JSzAvuFn3+v8HuJ9jYadf7YwTq9CphqnKxaHamaC9TmJB/FeMmPLokAA==" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /NOCANCEL /SUPPRESSMSGBOXES /CLOSEAPPLICATIONS" />
     </item>
   </channel>
 </rss>
